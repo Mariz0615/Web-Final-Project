@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tourist Places in Kyoto</title>
+
+<!-- Google Font -->
+<link href="https://fon ts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+/* ---------- GLOBAL ---------- */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #fdfbfb, #F5E7C6);
+}
+
+/* ---------- HEADER ---------- */
+.header {
+    text-align: center;
+    background: linear-gradient(135deg, #c31432, #240b36);
+    color: white;
+    padding: 50px 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+.header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+/* ---------- GRID ---------- */
+.places-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+/* ---------- FLIP CARD ---------- */
+.place-card {
+    perspective: 1200px;
+    height: 420px;
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.9s ease;
+    transform-style: preserve-3d;
+}
+
+.place-card:hover .card-inner {
+    transform: rotateY(180deg) scale(1.03);
+}
+
+/* ---------- FRONT & BACK ---------- */
+.card-front, .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    backface-visibility: hidden;
+    overflow: hidden;
+}
+
+/* ---------- FRONT ---------- */
+.card-front img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-front h2 {
+    margin: 15px;
+    color: #8b0000;
+}
+
+.card-front p {
+    margin: 0 15px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #444;
+}
+
+.btn {
+    margin: 15px;
+    padding: 10px 18px;
+    border: none;
+    background: #c0392b;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #01313b;
+}
+
+/* ---------- BACK ---------- */
+.card-back {
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+}
+
+.map-info {
+    font-size: 13px;
+    padding: 12px;
+    background: #f1f1f1;
+    border-bottom: 2px solid #111F35;
+}
+
+.map-info h4 {
+    margin: 4px 0;
+    color: #8b0000;
+}
+
+.map-info p {
+    margin: 4px 0;
+}
+
+.card-back iframe {
+    flex: 1;
+    width: 100%;
+    border: none;
+}
+
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <h1>Tourist Places in Kyoto</h1>
+    <p>Kyoto is one of Japan’s most famous tourist destinations, known for its rich history, traditional culture, and beautiful scenery.</p>
+</header>
+
+<section class="places-container">
+
+<!-- Kinkaku-ji -->
+<div class="place-card"> 
+<div class="card-inner">
+
+<div class="card-front"> 
+<img src="https://assets.hldycdn.com/articles/4eeb57_f41fd8d0b75a4c79823cc1f3c4182f74~mv2.jpg" alt="Kinkaku-ji">
+<h2>Kinkaku-ji</h2>
+<p>Kinkaku-ji, also known as the Golden Pavilion, is a famous Zen Buddhist temple covered in gold leaf.</p>
+<button class="btn">Explore</button>
+</div>
+
+<div class="card-back">
+<div class="map-info">
+<h4>📍 Route from Kyoto Kawaramachi</h4>
+<p>🚌 Bus No. 101 or 205</p>
+<p>⏱️ Time: ~40 minutes</p>
+<p>💴 Cost: ~¥230</p>
+</div>
+<iframe src="https://www.google.com/maps?q=Kinkaku-ji&output=embed"></iframe>
+</div>
+
+</div>
+</div>
+
+<!-- Fushimi Inari -->
+<div class="place-card">
+<div class="card-inner">
+
+<div class="card-front">
+<img src="https://waplus-kimono.com/kyoto/wp-content/uploads/2023/12/1_%E4%BC%8F%E8%A6%8B%E7%A8%B2%E8%8D%B7%E5%A4%A7%E7%A4%BE-scaled.jpg" alt="Fushimi Inari Shrine">
+<h2>Fushimi Inari Shrine</h2>
+<p>Famous for thousands of red torii gates leading through forested paths.</p>
+<button class="btn">Explore</button>
+</div>
+
+<div class="card-back">
+<div class="map-info">
+<h4>📍 Route from Kyoto Kawaramachi</h4>
+<p>🚆 Keihan Line → Fushimi-Inari Station</p>
+<p>⏱️ Time: ~20 minutes</p>
+<p>💴 Cost: ~¥280</p>
+</div>
+<iframe src="https://www.google.com/maps?q=Fushimi+Inari+Shrine&output=embed"></iframe>
+</div>
+
+</div>
+</div>
+
+<!-- Arashiyama -->
+<div class="place-card">
+<div class="card-inner">
+
+<div class="card-front">
+<img src="https://www.jal.co.jp/nz/en/guide-to-japan/destinations/articles/kyoto/5-ways-to-explore-bamboo-forest/_jcr_content/root/responsivegrid/sectioncontainer_cop/image_1306044576.coreimg.jpeg/1752466603460.jpeg" alt="Arashiyama Bamboo Grove">
+<h2>Arashiyama Bamboo Grove</h2>
+<p>A peaceful bamboo forest and one of Kyoto’s most popular scenic spots.</p>
+<button class="btn">Explore</button>
+</div>
+
+<div class="card-back">
+<div class="map-info">
+<h4>📍 Route from Kyoto Kawaramachi</h4>
+<p>🚆 Hankyu Line → Arashiyama Station</p>
+<p>⏱️ Time: ~25 minutes</p>
+<p>💴 Cost: ~¥240</p>
+</div>
+<iframe src="https://www.google.com/maps?q=Arashiyama+Bamboo+Grove&output=embed"></iframe>
+</div>
+
+</div>
+</div>
+
+<!-- Gion -->
+<div class="place-card">
+<div class="card-inner">
+
+<div class="card-front">
+<img src="https://rimage.gnst.jp/livejapan.com/public/img/in-kansai/area/as2601004_i.jpg?20260120063002&q=80" alt="Gion District">
+<h2>Gion District</h2>
+<p>Kyoto’s traditional district famous for old streets and tea houses.</p>
+<button class="btn">Explore</button>
+</div>
+
+<div class="card-back">
+<div class="map-info">
+<h4>📍 Route from Kyoto Kawaramachi</h4>
+<p>🚶 Walking distance or bus</p>
+<p>⏱️ Time: ~10 minutes</p>
+<p>💴 Cost: Free / ~¥230 (bus)</p>
+</div>
+<iframe src="https://www.google.com/maps?q=Gion+Kyoto&output=embed"></iframe>
+</div>
+
+</div>
+</div>
+
+</section>
+
+ 
+</body>
+</html>
